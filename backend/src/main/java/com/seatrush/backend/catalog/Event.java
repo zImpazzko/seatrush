@@ -18,4 +18,8 @@ public class Event {
     public String getVenue(){
         return venue;
     }
+
+    public Long getId() {
+        return id;
+    }
 }

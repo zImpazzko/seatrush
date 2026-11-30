@@ -17,4 +17,7 @@ public class Seat {
         return label;
     }
 
+    public Long getId() {
+        return id;
+    }
 }
